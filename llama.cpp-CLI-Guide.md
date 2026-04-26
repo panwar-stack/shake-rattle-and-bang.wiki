@@ -109,7 +109,7 @@ llama-cli -hf ggml-org/gemma-3-1b-it-GGUF:Q4_K_M
 | `-tb`, `--threads-batch N` | Number of CPU threads used while reading and processing the prompt. | `llama-cli -m model.gguf -t 8 -tb 12` |
 | `-C`, `--cpu-mask M` | Pins generation threads to specific CPU cores using a hexadecimal mask. | `llama-cli -m model.gguf --cpu-mask ff` |
 | `-Cr`, `--cpu-range lo-hi` | Pins generation threads to a range of CPU cores. | `llama-cli -m model.gguf --cpu-range 0-7` |
-| `--cpu-strict <0|1>` | Strictly enforces CPU placement when set to `1`. | `llama-cli -m model.gguf --cpu-range 0-7 --cpu-strict 1` |
+| `--cpu-strict <0\|1>` | Strictly enforces CPU placement when set to `1`. | `llama-cli -m model.gguf --cpu-range 0-7 --cpu-strict 1` |
 | `--prio N` | Sets process or thread priority. Use carefully. | `llama-cli -m model.gguf --prio 2` |
 | `--poll <0...100>` | Controls how actively threads wait for work. Higher values may reduce latency but use more CPU. | `llama-cli -m model.gguf --poll 75` |
 | `-Cb`, `--cpu-mask-batch M` | CPU mask for prompt processing. | `llama-cli -m model.gguf --cpu-mask-batch ff00` |
@@ -194,7 +194,7 @@ llama-cli -hf ggml-org/gemma-3-1b-it-GGUF:Q4_K_M
 | `-sm`, `--split-mode {none,layer,row}` | Decides how to split work across multiple GPUs. | `llama-cli -m model.gguf -sm layer` |
 | `-ts`, `--tensor-split N0,N1,N2,...` | Sets the proportion of model data assigned to each GPU. | `llama-cli -m model.gguf -ts 3,1` |
 | `-mg`, `--main-gpu INDEX` | Chooses the main GPU index for some split modes. | `llama-cli -m model.gguf -mg 0` |
-| `-fit`, `--fit [on|off]` | Lets llama.cpp adjust unset values to fit device memory. | `llama-cli -m model.gguf --fit on` |
+| `-fit`, `--fit [on\|off]` | Lets llama.cpp adjust unset values to fit device memory. | `llama-cli -m model.gguf --fit on` |
 | `-fitt`, `--fit-target MiB0,MiB1,...` | Memory margin to leave free per device when using fit mode. | `llama-cli -m model.gguf --fit-target 1024` |
 | `-fitc`, `--fit-ctx N` | Minimum context size allowed when fit mode adjusts settings. | `llama-cli -m model.gguf --fit-ctx 4096` |
 | `--op-offload`, `--no-op-offload` | Offloads host tensor operations to device when possible. | `llama-cli -m model.gguf --op-offload` |
