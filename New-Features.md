@@ -1,4 +1,4 @@
-# New Features my fork of opencode https://github.com/panwar-stack/opencode 
+### New Features my fork of opencode https://github.com/panwar-stack/opencode 
 
 - **Multi-Root Sessions**  
   Work across multiple project directories in a single session. Add, rename, remove, and inspect roots from the TUI with `/roots`, while tools and prompt context stay aware of every registered workspace.
@@ -27,5 +27,3 @@
 - **Better Agent Team Guardrails**  
   Team coordination is stricter and more predictable: nested team creation is blocked, teammate prompts expose the full coordination toolset, and messaging behavior is more reliable.
 
-- **Updated Product Docs**  
-  README and docs now better highlight current OpenCode capabilities, especially agent teams, subagents, review memory, and workflow commands.
