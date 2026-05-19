@@ -1,6 +1,6 @@
 # Shake, Rattle, and Bang Wiki
 
-> A working notebook for agentic coding systems, opencode proposals, local model tooling, and reusable engineering workflows.
+> A working notebook for all my agentic coding systems, opencode proposals, local model tooling, and reusable engineering workflows.
 
 ![Wiki](https://img.shields.io/badge/wiki-knowledge_hub-0969DA)
 ![Focus](https://img.shields.io/badge/focus-agentic_engineering-2DA44E)
@@ -42,7 +42,7 @@ This wiki is organized around practical engineering notes and proposal drafts. U
 
 ---
 
-## Related Repo Notes
+## Related  Notes
 
 | Resource | Summary |
 | --- | --- |
@@ -58,10 +58,3 @@ This wiki is organized around practical engineering notes and proposal drafts. U
 | [The Cartographer Of Small Lights](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/The-Cartographer-Of-Small-Lights) | Long-form creative writing kept separate from the engineering proposal index. |
 
 ---
-
-## Wiki Maintenance
-
-- Keep proposal pages status-labeled as `In progress`, `Pending`, `Done`, or `Archived`.
-- Add new pages to one of the sections above when they become useful outside a single session.
-- Prefer concise summaries here and leave implementation detail inside the linked pages.
-- Keep repo-hosted notes in the related repo section when they are not native wiki pages.
