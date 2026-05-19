@@ -1,4 +1,4 @@
-# Shake, Rattle, and Bang Wiki
+# Shake, Rattle, and Bang
 
 > A working notebook for all my agentic coding systems, opencode proposals, local model tooling, and reusable engineering workflows.
 
