@@ -1,4 +1,4 @@
-### New Features my fork of opencode https://github.com/panwar-stack/opencode 
+### New Features in my fork of opencode https://github.com/panwar-stack/opencode 
 
 - **Multi-Root Sessions**  
   Work across multiple project directories in a single session. Add, rename, remove, and inspect roots from the TUI with `/roots`, while tools and prompt context stay aware of every registered workspace.
