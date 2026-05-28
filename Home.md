@@ -14,6 +14,7 @@ This wiki is organized around practical engineering notes and proposal drafts. U
 
 | Need | Start with | Why |
 | --- | --- | --- |
+| Sandboxed Execution| https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Sandboxed-Execution-Technical-Spec | Add Docker-backed runtime isolation for built-in shell execution|
 | Understand the active opencode design work | [Multi Root Session Support](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-Multi-Root-Session-Support-for-opencode) | Current proposal for multi-directory session support. |
 | Review autonomous GitHub workflow ideas | [GitHub Reviewed Autonomous Workflows](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-GitHub-Reviewed-Autonomous-Workflows-for-Opencode) | Defines a review-gated workflow from planning to implementation PRs. |
 | Explore multi-agent coordination | [Agent Teams Proposal](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Opencode:-Agent-Teams-Proposal) | Captures the shape of coordinated background teammate sessions. |
