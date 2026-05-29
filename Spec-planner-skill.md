@@ -74,7 +74,7 @@ Verification:
 ## Open Questions
 
 - <Question with a default recommendation when possible.>
-```
+
 
 ## Writing Rules
 
