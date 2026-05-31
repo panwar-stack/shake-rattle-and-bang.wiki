@@ -12,26 +12,18 @@
 
 This wiki is organized around practical engineering notes and proposal drafts. Use it as a map for current ideas, ready-to-use guides, and reusable workflow patterns.
 
-| Need | Start with | Why |
-| --- | --- | --- |
-| Sandboxed Execution| https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Sandboxed-Execution-Technical-Spec | Add Docker-backed runtime isolation for built-in shell execution|
-| Understand the active opencode design work | [Multi Root Session Support](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-Multi-Root-Session-Support-for-opencode) | Current proposal for multi-directory session support. |
-| Review autonomous GitHub workflow ideas | [GitHub Reviewed Autonomous Workflows](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-GitHub-Reviewed-Autonomous-Workflows-for-Opencode) | Defines a review-gated workflow from planning to implementation PRs. |
-| Explore multi-agent coordination | [Agent Teams Proposal](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Opencode:-Agent-Teams-Proposal) | Captures the shape of coordinated background teammate sessions. |
-| Run local models from the command line | [llama.cpp CLI Guide](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/llama.cpp-CLI-Guide) | A ready-to-use field guide for `llama-cli`. |
-| Turn rough tasks into specs | [Spec Planner Skill](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Spec-planner-skill) | A reusable skill pattern for writing implementation-ready specs. |
+| Need | Start with | Why | Status|
+| --- | --- | --- | --- |
+| Sandboxed Execution| https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Sandboxed-Execution-Technical-Spec | Add Docker-backed runtime isolation for built-in shell execution| Done |
+| Add Repository memory to opencode|  https://github.com/panwar-stack/opencode/blob/master/packages/opencode/specs/repository-memory.md | Add repository memory to opencode so agents can use recent repository history and high-activity file summaries to localize bugs before reading source| Done |
+| Work across multiple root directories | [Multi Root Session Support](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-Multi-Root-Session-Support-for-opencode) | Current proposal for multi-directory session support. | Done |
+| Review autonomous GitHub workflow ideas | [GitHub Reviewed Autonomous Workflows](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-GitHub-Reviewed-Autonomous-Workflows-for-Opencode) | Defines a review-gated workflow from planning to implementation PRs. | Proposal |
+| Explore multi-agent coordination | [Agent Teams Proposal](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Opencode:-Agent-Teams-Proposal) | Captures the shape of coordinated background teammate sessions. | Done |
+| Run local models from the command line | [llama.cpp CLI Guide](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/llama.cpp-CLI-Guide) | A ready-to-use field guide for `llama-cli`. | NA |
+| Turn rough tasks into specs | [Spec Planner Skill](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Spec-planner-skill) | A reusable skill pattern for writing implementation-ready specs. | Done |
 
 ---
 
-## Current Work
-
-| Status | Page | Summary |
-| --- | --- | --- |
-| In progress | [Multi Root Session Support](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-Multi-Root-Session-Support-for-opencode) | First-pass design for allowing one opencode session to work across multiple registered directories. |
-| Pending | [GitHub Reviewed Autonomous Workflows](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Proposal-spec:-GitHub-Reviewed-Autonomous-Workflows-for-Opencode) | Proposal for auditable autonomous work with separate plan approval and code approval pull requests. |
-| Done | [Agent Teams Proposal](https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Opencode:-Agent-Teams-Proposal) | Proposal for lead-session coordination of background teammate agents, shared tasks, mailbox messages, and plan gates. |
-
----
 
 ## Tools And Skills
 
