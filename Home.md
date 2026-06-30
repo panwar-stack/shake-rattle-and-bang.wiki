@@ -14,6 +14,7 @@ This wiki is organized around practical engineering notes and proposal drafts. U
 
 | Need | Start with | Why | Status|
 | --- | --- | --- | --- |
+| Local FUGU| https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Local-Fugu|  Run one OpenCode turn through multiple private model branches and synthesize a single final answer| Done |
 | Sidecar Supervisor| https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Sidecar-Supervisor-for-Agentic-Coding-Harnesses|  Continuously observes the coding session, builds a live model of progress and risk, and provides expert steering | Rejected |
 | Sandboxed Execution| https://github.com/panwar-stack/shake-rattle-and-bang/wiki/Sandboxed-Execution-Technical-Spec | Add Docker-backed runtime isolation for built-in shell execution| Done |
 | Add Repository memory to opencode|  https://github.com/panwar-stack/opencode/blob/master/packages/opencode/specs/repository-memory.md | Add repository memory to opencode so agents can use recent repository history and high-activity file summaries to localize bugs before reading source| Done |
