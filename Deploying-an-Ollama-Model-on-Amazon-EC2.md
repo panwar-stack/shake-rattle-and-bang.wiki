@@ -28,12 +28,12 @@ The developer needs an environment that can
 
 The deployment command can look like this:
 
-**```sh**
-**./aws-ec2-vm.sh create mlbox \**
-  **--model gemma3:4b \**
-  **--instance-type g6.xlarge \**
-  **--cidr 203.0.113.0/24**
-**```**
+```sh
+./aws-ec2-vm.sh create mlbox \
+  --model gemma3:4b \
+  --instance-type g6.xlarge \
+  --cidr 203.0.113.0/24
+```
 
 This command creates a managed virtual machine named `mlbox`, selects the `g6.xlarge` instance type, provisions Ollama, and prepares the selected model.
 
@@ -64,9 +64,9 @@ For a continuously available application, cost, capacity, monitoring, and scalin
 
 The following option limits access to the specified network:
 
-**```sh**
-**--cidr 203.0.113.0/24**
-**```**
+```sh
+--cidr 203.0.113.0/24
+```
 
 A Classless Inter Domain Routing range controls which source addresses are permitted through the managed security group.
 A smaller range provides tighter access.
@@ -78,12 +78,12 @@ For example, access from one public Internet Protocol address can be represented
 
 A model environment intended for one developer could therefore be created with:
 
-**```sh**
-**./aws-ec2-vm.sh create mlbox \**
-  **--model gemma3:4b \**
-  **--instance-type g6.xlarge \**
-  **--cidr 203.0.113.10/32**
-**```**
+```sh
+./aws-ec2-vm.sh create mlbox \
+  --model gemma3:4b \
+  --instance-type g6.xlarge \
+  --cidr 203.0.113.10/32
+```
 
 This is safer than allowing access from every Internet address.
 
