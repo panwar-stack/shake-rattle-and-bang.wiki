@@ -1,3 +1,14 @@
+# OC2
+
+**A coding-agent harness for work that does not fit in one prompt.**
+https://github.com/panwar-stack/oc2 
+
+Investigate a repository, edit with permission gates, resume the session later, or divide a larger job among coordinated workers. OC2 keeps the session, tools, repository context, and model provider behind one interface.
+
+```
+curl -fsSL https://panwar-stack.github.io/oc2/install | bash
+``` 
+
 # Shake, Rattle, and Bang
 
 > A working notebook for all my agentic coding systems, opencode proposals, local model tooling, and reusable engineering workflows.
